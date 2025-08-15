@@ -21,7 +21,7 @@ export default function LocationVerifier() {
   const [areBoundingBoxInputsDisabled, setAreBoundingBoxInputsDisabled] = useState<boolean>(false);
 
   // Replace with your deployed contract address on Arbitrum Stylus
-  const CONTRACT_ADDRESS = "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527"; // Update with your contract address
+  const CONTRACT_ADDRESS = "0x60A9E99C1592ad7D133fffeB9fed3CC8a50aCA08"; // Update with your contract address
   const CONTRACT_ABI = [
     {
       inputs: [
